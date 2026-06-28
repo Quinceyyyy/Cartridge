@@ -1,0 +1,7 @@
+#ifndef GAME_CONSTANTS_H
+#define GAME_CONSTANTS_H
+
+#define SCREEN_WIDTH  160
+#define SCREEN_HEIGHT 144
+
+#endif
